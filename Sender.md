@@ -1,0 +1,51 @@
+A message looks as follows:
+
+    FLRDF0A52>APRS,qAS,LSTB:/220132h4658.70N/00707.72Ez090/054/A=001424 !W37! id06DF0A52 +020fpm +0.0rot 55.2dB 0e -6.2kHz gps4x6 hearD7EA hearDA95
+
+The first two groups are standard APRS:
+
+    FLRDF0A52>APRS,qAS,LSTB:/220132h4658.70N/00707.72Ez090/054/A=001424 !W37!
+
+* `FLRDF0A52>`: origin
+  * `FLRDF0A52`: sender callsign (may include device ID)
+* `APRS,qAS,LSTB:`: source
+  * `APRS`: software version (always "APRS")
+  * `qAS`: [q construct](http://aprs-is.net/q.aspx) (not suited for beacon identifcation)
+  * `LTSB`: receiver callsign
+* `/`: position with timestamp follows
+* `220132h`: timestamp in 24h notation UTC (22 hours, 1 minute, 32 seconds)
+  * `4658.70N/00707.72Ez`: position (WSG84) - see position precision enhancement below as well
+  * `4658.70N`: latitude (46 degrees, 58.70 minutes north)
+  * `/`: [display symbol](http://wa8lmf.net/aprs/APRS_symbols.htm) - table to use (primary symbol table)
+  * `00707.72E`: longitude (007 degrees, 07.77 minutes east)
+  * `z`: [display symbol](http://wa8lmf.net/aprs/APRS_symbols.htm) - position in table "/" to use (house symbol)
+* `090/054`: *optional* heading and speed ("000/000" indicates no data)
+  * `090`: heading (001 thru 360) in degrees ("090" = east)
+  * `054`: speed in knots
+* `/A=001424`: altitude (1424 feet)
+* `!W37!`: position precision enhancement
+  * `3`: latitude minutes third decimal digit (46 degrees, 58.70<b>3</b> minutes north)
+  * `7`: longitude minutes third decimal digit (007 degrees, 07.72<b>7</b> minutes east)
+
+All subsequent groups are OGN specific sender details:
+
+    id06DF0A52 +020fpm +0.0rot 55.2dB 0e -6.2kHz gps4x6 hearD7EA hearDA95
+
+* `id02DF0A52`
+  * 0x`06` = 0b`00000110`: sender details (2 digit hex number encoding 8 bits)
+      * 0b`0` = `false`: stealth mode boolean (should never be "1")
+      * 0b`0` = `false`: no-tracking boolean (must ignore if "1")
+      * 0b`0001` = `1`: [sender (aircraft) type](https://github.com/glidernet/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/beacon/AircraftType.java) ("GLIDER")
+      * 0b`10` = `2`: [address type](https://github.com/glidernet/ogn-commons-java/blob/master/src/main/java/org/ogn/commons/beacon/AddressType.java) ("FLARM")
+  * `DF0A52`: sender address
+* `+020fpm`: climb rate in "feet per minute"
+* `+0.0rot`: turn rate in "half turn per 2 minutes"
+* `55.2dB`: signal to noise ratio (5db are considered the lower limit for meaningful reception)
+* `0e`: CRC error rate (>5 is considered unusable)
+* `-6.2kHz`: frequency offset (should be constant thanks to GSM sync)
+* `gps4x6`: *optional* GPS signal quality
+ * `4`: horizontal accuracy (4 meters)
+ * `6`: vertical accuracy (6 meters)
+* `hearD7EA hearDA95`: *optional* other devices received by this device
+  * `hearD7EA`: receiving device with ID ending "D7EA"
+  * `hearDA95`: receiving device with ID ending "DA95"
