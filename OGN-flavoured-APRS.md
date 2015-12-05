@@ -2,4 +2,4 @@
 
 There are three kind of APRS messages:
 
-[[Sender]] (aircraft)] and [[receiver]] messages are both of APRS data type "position with timestamp" and therefore similar in structure. The third kind are [[comment]] messages which make sure the connection is kept alive.
+[[Sender]] (aircraft) and [[receiver]] messages are both of APRS data type "position with timestamp" and therefore similar in structure. The third kind are [[comment]] messages which make sure the connection is kept alive.
