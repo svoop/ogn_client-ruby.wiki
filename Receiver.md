@@ -41,5 +41,5 @@ All subsequent groups are OGN specific receiver details:
   * `3.1ms`: offset from reference time
   * `-3.8ppm`: correction (parts-per-million)
 * `+33.6C`: *optional* CPU temperature
-* `RF:+33.66dB`: RTLSDR information
+* `RF:+33.66dB`: *optional* RTLSDR information
   * `+33.66db`: signal-to-noise ratio
