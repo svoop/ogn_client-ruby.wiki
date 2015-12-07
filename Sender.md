@@ -2,7 +2,7 @@ A sender (aircraft) message looks as follows:
 
     FLRDF0A52>APRS,qAS,LSTB:/220132h4658.70N/00707.72Ez090/054/A=001424 !W37! id06DF0A52 +020fpm +0.0rot 55.2dB 0e -6.2kHz gps4x6 hearD7EA hearDA95
 
-## Head
+---
 
 The first two groups are standard APRS:
 
@@ -29,7 +29,7 @@ The first two groups are standard APRS:
   * `3`: latitude minutes third decimal digit (46 degrees, 58.70<b>3</b> minutes north)
   * `7`: longitude minutes third decimal digit (007 degrees, 07.72<b>7</b> minutes east)
 
-## Tail
+---
 
 All subsequent groups are OGN specific sender details:
 
