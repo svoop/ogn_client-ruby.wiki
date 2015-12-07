@@ -52,7 +52,7 @@ All subsequent groups are OGN specific sender details:
  * `4`: horizontal accuracy (4 meters)
  * `6`: vertical accuracy (6 meters)
 * `s6.01`: *optional* FLARM software version
-* `h03`: *optional* FLARM protocol version
+* `h03`: *optional* FLARM hardware version (hex)
 * `rDDACC4`: *optional* FLARM device ID
 * `hearD7EA hearDA95`: *optional* other FLARM devices received by this device
   * `hearD7EA`: receiving FLARM device with ID ending "D7EA"
