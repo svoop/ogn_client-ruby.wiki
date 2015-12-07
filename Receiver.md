@@ -1,6 +1,6 @@
 A receiver message looks as follows:
 
-    LKHS>APRS,TCPIP*,qAC,GLIDERN2:/211635h4902.45NI01429.51E&000/000/A=001689 v0.2.4.ARM CPU:0.2 RAM:777.7/972.2MB NTP:3.1ms/-3.8ppm +33.6C RF:+33.66dB
+    LKHS>APRS,TCPIP*,qAC,GLIDERN2:/211635h4902.45NI01429.51E&000/000/A=001689 v0.2.4.ARM CPU:0.2 RAM:777.7/972.2MB NTP:3.1ms/-3.8ppm +33.6C RF:+62-0.8ppm/+33.66dB
 
 ---
 
@@ -31,7 +31,7 @@ The first group is standard APRS:
 
 All subsequent groups are OGN specific receiver details:
 
-    v0.2.4.ARM CPU:0.2 RAM:777.7/972.2MB NTP:3.1ms/-3.8ppm +33.6C RF:+33.66dB
+    v0.2.4.ARM CPU:0.2 RAM:777.7/972.2MB NTP:3.1ms/-3.8ppm +33.6C RF:+62-0.8ppm/+33.66dB
 
 * `v0.2.4.ARM`: *optional* software and hardware
   * `0.2.4`: software version
@@ -45,5 +45,7 @@ All subsequent groups are OGN specific receiver details:
   * `3.1ms`: offset from reference time
   * `-3.8ppm`: correction (parts-per-million)
 * `+33.6C`: *optional* CPU temperature
-* `RF:+33.66dB`: *optional* RTLSDR information
+* `+62-0.8ppm/+33.66dB`: *optional* RTLSDR information
+  * `+62`: *optional* manual correction
+  * `-0.8ppm`: *optional* automatic correction based on GSM
   * `+33.66db`: signal-to-noise ratio
