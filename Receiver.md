@@ -24,7 +24,7 @@ The first group is standard APRS:
   * `&`: [display symbol](http://wa8lmf.net/aprs/APRS_symbols.htm) - position in table "I" to use (diamond symbol with overlay)
 * `000/000`: *optional* heading and speed ("000/000" indicates no data)
   * `000`: heading (001 thru 360) in degrees ("000" = no data)
-  * `000`: speed in knots (heading "000" = no data)
+  * `000`: ground speed in knots (heading "000" = no data)
 * `/A=001689`: altitude (1689 feet)
 
 ---
