@@ -1,6 +1,6 @@
 A sender (aircraft) message looks as follows:
 
-    FLRDF0A52>APRS,qAS,LSTB:/220132h4658.70N/00707.72Ez090/054/A=001424 !W37! id06DF0A52 +020fpm +0.0rot 55.2dB 0e -6.2kHz gps4x6 hearD7EA hearDA95
+    FLRDF0A52>APRS,qAS,LSTB:/220132h4658.70N/00707.72Ez090/054/A=001424 !W37! id06DF0A52 +020fpm +0.0rot 55.2dB 0e -6.2kHz gps4x6 hearD7EA hearDA95 s6.01 h03 rDDACC4
 
 ---
 
@@ -33,7 +33,7 @@ The first two groups are standard APRS:
 
 All subsequent groups are OGN specific sender details:
 
-    id06DF0A52 +020fpm +0.0rot FL000.00 55.2dB 0e -6.2kHz gps4x6 hearD7EA hearDA95
+    id06DF0A52 +020fpm +0.0rot FL000.00 55.2dB 0e -6.2kHz gps4x6 hearD7EA hearDA95 s6.01 h03 rDDACC4
 
 * `id02DF0A52`
   * 0x`06` = 0b`00000110`: sender details (2 digit hex number encoding 8 bits)
@@ -54,3 +54,6 @@ All subsequent groups are OGN specific sender details:
 * `hearD7EA hearDA95`: *optional* other devices received by this device
   * `hearD7EA`: receiving device with ID ending "D7EA"
   * `hearDA95`: receiving device with ID ending "DA95"
+* `s6.01`: *unknown*
+* `h03`: *unknown*
+* `rDDACC4`: *unknown*
