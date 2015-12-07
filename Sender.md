@@ -54,6 +54,6 @@ All subsequent groups are OGN specific sender details:
 * `hearD7EA hearDA95`: *optional* other devices received by this device
   * `hearD7EA`: receiving device with ID ending "D7EA"
   * `hearDA95`: receiving device with ID ending "DA95"
-* `s6.01`: *unknown*
-* `h03`: *unknown*
-* `rDDACC4`: *unknown*
+* `s6.01`: *optional* FLARM software version
+* `h03`: *optional* FLARM protocol version
+* `rDDACC4`: *optional* FLARM ID
