@@ -23,7 +23,7 @@ The first two groups are standard APRS:
   * `z`: [display symbol](http://wa8lmf.net/aprs/APRS_symbols.htm) - position in table "/" to use (house symbol)
 * `090/054`: *optional* heading and speed ("000/000" indicates no data)
   * `090`: heading (001 thru 360) in degrees ("090" = east)
-  * `054`: speed in knots
+  * `054`: ground speed in knots
 * `/A=001424`: altitude (1424 feet)
 * `!W37!`: position precision enhancement
   * `3`: latitude minutes third decimal digit (46 degrees, 58.70<b>3</b> minutes north)
