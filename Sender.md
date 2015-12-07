@@ -51,9 +51,9 @@ All subsequent groups are OGN specific sender details:
 * `gps4x6`: *optional* GPS signal quality
  * `4`: horizontal accuracy (4 meters)
  * `6`: vertical accuracy (6 meters)
-* `hearD7EA hearDA95`: *optional* other devices received by this device
-  * `hearD7EA`: receiving device with ID ending "D7EA"
-  * `hearDA95`: receiving device with ID ending "DA95"
 * `s6.01`: *optional* FLARM software version
 * `h03`: *optional* FLARM protocol version
-* `rDDACC4`: *optional* FLARM ID
+* `rDDACC4`: *optional* FLARM device ID
+* `hearD7EA hearDA95`: *optional* other FLARM devices received by this device
+  * `hearD7EA`: receiving FLARM device with ID ending "D7EA"
+  * `hearDA95`: receiving FLARM device with ID ending "DA95"
