@@ -2,6 +2,8 @@ A receiver message looks as follows:
 
     LKHS>APRS,TCPIP*,qAC,GLIDERN2:/211635h4902.45NI01429.51E&000/000/A=001689 v0.2.4.ARM CPU:0.2 RAM:777.7/972.2MB NTP:3.1ms/-3.8ppm +33.6C RF:+33.66dB
 
+---
+
 The first group is standard APRS:
 
     LKHS>APRS,TCPIP*,qAC,GLIDERN2:/211635h4902.45NI01429.51E&000/000/A=001689
@@ -24,6 +26,8 @@ The first group is standard APRS:
   * `000`: heading (001 thru 360) in degrees ("000" = no data)
   * `000`: speed in knots (heading "000" = no data)
 * `/A=001689`: altitude (1689 feet)
+
+---
 
 All subsequent groups are OGN specific receiver details:
 
