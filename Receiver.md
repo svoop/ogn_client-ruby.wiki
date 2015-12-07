@@ -33,9 +33,9 @@ All subsequent groups are OGN specific receiver details:
 
     v0.2.4.ARM CPU:0.2 RAM:777.7/972.2MB NTP:3.1ms/-3.8ppm +33.6C RF:+33.66dB
 
-* `v0.2.4.ARM`: software and hardware
+* `v0.2.4.ARM`: *optional* software and hardware
   * `0.2.4`: software version
-  * `ARM`: hardware platform
+  * `ARM`: *optional* hardware platform
 * `CPU:0.2`: CPU
   * `0.2`: load average
 * `RAM:777.7/972.2MB`: memory in MB
