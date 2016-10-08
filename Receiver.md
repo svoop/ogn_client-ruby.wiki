@@ -1,6 +1,6 @@
 A complete receiver message (version 0.2.5) looks as follows:
 
-    LKHS>APRS,TCPIP*,qAC,GLIDERN2:/211635h4902.45NI01429.51E&000/000/A=001689 v0.2.5.ARM CPU:0.2 RAM:777.7/972.2MB NTP:3.1ms/-3.8ppm +33.6C 14/16Acfts[1h] RF:+62-0.8ppm/+33.66dB/+19.4dB@10km[112619]/+25.0dB@10km[8/15]
+    LKHS>APRS,TCPIP*,qAC,GLIDERN2:/211635h4902.45NI01429.51E&000/000/A=001689 v0.2.5.ARM CPU:0.2 RAM:777.7/972.2MB NTP:3.1ms/-3.8ppm 4.902V 0.583A +33.6C 14/16Acfts[1h] RF:+62-0.8ppm/+33.66dB/+19.4dB@10km[112619]/+25.0dB@10km[8/15]
 
 ---
 
@@ -31,7 +31,7 @@ The first group is standard APRS:
 
 All subsequent groups are OGN specific receiver details:
 
-    v0.2.5.ARM CPU:0.2 RAM:777.7/972.2MB NTP:3.1ms/-3.8ppm +33.6C 14/16Acfts[1h] RF:+62-0.8ppm/+33.66dB/+19.4dB@10km[112619]/+25.0dB@10km[8/15]
+    v0.2.5.ARM CPU:0.2 RAM:777.7/972.2MB NTP:3.1ms/-3.8ppm 4.902V 0.583A +33.6C 14/16Acfts[1h] RF:+62-0.8ppm/+33.66dB/+19.4dB@10km[112619]/+25.0dB@10km[8/15]
 
 * `v0.2.5.ARM`: *optional* software and hardware
   * `0.2.4`: software version
@@ -44,6 +44,8 @@ All subsequent groups are OGN specific receiver details:
 * `NTP:3.1ms/-3.8ppm`: real-time clock 
   * `3.1ms`: offset from reference time
   * `-3.8ppm`: correction (parts-per-million)
+* `4.902V`: *optional* board voltage
+* `0.583A`: *optional* board amperage
 * `+33.6C`: *optional* CPU temperature
 * `14/16Acfts[1h]`: *optional* senders (aircraft) received within the last hour
   * `14`: visible senders received
