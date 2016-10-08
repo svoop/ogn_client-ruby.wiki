@@ -8,7 +8,7 @@
 * [[OGN flavoured APRS]]
 
 ## References
-* [APRS filters](http://www.aprs-is.net/javAPRSFilter.aspx)
 * [OGN wiki (maybe out of date)](http://wiki.glidernet.org/wiki:subscribe-to-ogn-data)
 * [OGN software](https://github.com/glidernet)
-* [OGN messages](https://github.com/glidernet/ogn-commons-java/tree/master/src/main/java/org/ogn/commons/beacon) (reference implementation in Java)
+* [OGN RF to APRS Relay](https://github.com/glidernet/ogn-rf)
+* [APRS filters](http://www.aprs-is.net/javAPRSFilter.aspx)
