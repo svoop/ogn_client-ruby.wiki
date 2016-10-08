@@ -31,9 +31,9 @@ The first group is standard APRS:
 
 All subsequent groups are OGN specific receiver details:
 
-    v0.2.4.ARM CPU:0.2 RAM:777.7/972.2MB NTP:3.1ms/-3.8ppm +33.6C 14/16Acfts[1h] RF:+62-0.8ppm/+33.66dB/+19.4dB@10km[112619]/+25.0dB@10km[8/15]
+    v0.2.5.ARM CPU:0.2 RAM:777.7/972.2MB NTP:3.1ms/-3.8ppm +33.6C 14/16Acfts[1h] RF:+62-0.8ppm/+33.66dB/+19.4dB@10km[112619]/+25.0dB@10km[8/15]
 
-* `v0.2.4.ARM`: *optional* software and hardware
+* `v0.2.5.ARM`: *optional* software and hardware
   * `0.2.4`: software version
   * `ARM`: *optional* hardware platform
 * `CPU:0.2`: CPU
