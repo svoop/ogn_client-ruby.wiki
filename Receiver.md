@@ -53,12 +53,10 @@ All subsequent groups are OGN specific receiver details:
   * `+62`: *optional* manual correction
   * `-0.8ppm`: *optional* automatic correction based on GSM
   * `+33.66db`: signal-to-noise ratio
-* `+19.4dB@10km[112619]`: *optional* normalized sensitivity of all senders (aircraft) within the last 24 hours
-  * `+19.4dB`: average signal-to-noise ratio normalized to the given distance
-  * `10km`: normalization distance
-  * `112619`: <i>TBA</i>
-* `+25.0dB@10km[8/15]`: *optional* normalized sensitivity of good senders (aircraft) within the last 24 hours
-  * `+25.0dB`: average signal-to-noise ratio normalized to the given distance
-  * `10km`: normalization distance
+* `+19.4dB@10km[112619]`: *optional* sensitivity of all senders (aircraft)
+  * `+19.4dB@10km`: average signal-to-noise ratio normalized to the given distance
+  * `112619`: number of analyzed messages
+* `+25.0dB@10km[8/15]`: *optional* sensitivity of good senders (aircraft) within the last 24 hours
+  * `+25.0dB@10km`: average signal-to-noise ratio normalized to 10km distance
   * `8`: number of senders which are considered good and properly transmitting
   * `15`: total number of senders (the difference of 7 are considered bad and not properly transmitting)
