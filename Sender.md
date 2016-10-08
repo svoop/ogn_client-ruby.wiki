@@ -1,4 +1,4 @@
-A sender (aircraft) message looks as follows:
+A complete sender (aircraft) message version 0.2.5 looks as follows:
 
     FLRDF0A52>APRS,qAS,LSTB:/220132h4658.70N/00707.72Ez090/054/A=001424 !W37! id06DF0A52 +020fpm +0.0rot 55.2dB 0e -6.2kHz gps4x6 s6.01 h03 rDDACC4 hearD7EA hearDA95
 
