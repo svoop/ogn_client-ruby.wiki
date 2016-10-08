@@ -1,6 +1,6 @@
 A complete sender (aircraft) message (version 0.2.5) looks as follows:
 
-    FLRDF0A52>APRS,qAS,LSTB:/220132h4658.70N/00707.72Ez090/054/A=001424 !W37! id06DF0A52 +020fpm +0.0rot 55.2dB 0e -6.2kHz gps4x6 s6.01 h03 rDDACC4 hearD7EA hearDA95
+    FLRDF0A52>APRS,qAS,LSTB:/220132h4658.70N/00707.72Ez090/054/A=001424 !W37! id06DF0A52 +020fpm +0.0rot 55.2dB 0e -6.2kHz gps4x6 s6.01 h03 rDDACC4 +5.0dBm hearD7EA hearDA95
 
 ---
 
@@ -33,7 +33,7 @@ The first two groups are standard APRS:
 
 All subsequent groups are OGN specific sender details:
 
-    id06DF0A52 +020fpm +0.0rot FL000.00 55.2dB 0e -6.2kHz gps4x6 s6.01 h03 rDDACC4 hearD7EA hearDA95
+    id06DF0A52 +020fpm +0.0rot FL000.00 55.2dB 0e -6.2kHz gps4x6 s6.01 h03 rDDACC4 +5.0dBm hearD7EA hearDA95
 
 * `id02DF0A52`
   * 0x`06` = 0b`00000110`: sender details (2 digit hex number encoding 8 bits)
@@ -54,6 +54,7 @@ All subsequent groups are OGN specific sender details:
 * `s6.01`: *optional* FLARM software version
 * `h03`: *optional* FLARM hardware version (hex)
 * `rDDACC4`: *optional* FLARM device ID
+* `+5.0dBm`: *optional* power ratio :warning: unconfirmed
 * `hearD7EA hearDA95`: *optional* other FLARM devices received by this device
   * `hearD7EA`: receiving FLARM device with ID ending "D7EA"
   * `hearDA95`: receiving FLARM device with ID ending "DA95"
