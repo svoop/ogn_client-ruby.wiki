@@ -45,19 +45,20 @@ All subsequent groups are OGN specific receiver details:
   * `3.1ms`: offset from reference time
   * `-3.8ppm`: correction (parts-per-million)
 * `+33.6C`: *optional* CPU temperature
-* `14/16Acfts[1h]`: 
-  * `14`: <i>TBA</i>
-  * `16`: <i>TBA</i>
-  * `1h`: <i>TBA</i>
+* `14/16Acfts[1h]`: *optional* senders (aircraft) received within the specified timeframe
+  * `14`: visible senders received
+  * `16`: total senders received (the difference of 2 are invisible senders by setting either "no-track" on the device or "invisible" in the database) 
+  * `1h`: timeframe "within the last hour"
 * `+62-0.8ppm/+33.66dB`: *optional* RTLSDR information
   * `+62`: *optional* manual correction
   * `-0.8ppm`: *optional* automatic correction based on GSM
   * `+33.66db`: signal-to-noise ratio
-* `+19.4dB@10km[112619]`: <i>TBA</i>
-  * `+19.4dB`: <i>TBA</i>
-  * `10km`: <i>TBA</i>
+* `+19.4dB@10km[112619]`: *optional* normalized sensitivity of all senders (aircraft) within the last 24 hours
+  * `+19.4dB`: average signal-to-noise ratio normalized to the given distance
+  * `10km`: normalization distance
   * `112619`: <i>TBA</i>
-* `+25.0dB@10km[8/15]`: <i>TBA</i>
-  * `+25.0dB`: <i>TBA</i>
-  * `10km`: <i>TBA</i>
-  * `8/15`: <i>TBA</i>
+* `+25.0dB@10km[8/15]`: *optional* normalized sensitivity of good senders (aircraft) within the last 24 hours
+  * `+25.0dB`: average signal-to-noise ratio normalized to the given distance
+  * `10km`: normalization distance
+  * `8`: number of senders which are considered good and properly transmitting
+  * `15`: total number of senders (the difference of 7 are considered bad and not properly transmitting)
