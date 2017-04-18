@@ -16,7 +16,7 @@ The first two groups are standard APRS:
   * `LTSB`: receiver callsign
 * `/`: position with timestamp follows
 * `220132h`: timestamp in 24h notation UTC (22 hours, 1 minute, 32 seconds)
-  * `4658.70N/00707.72Ez`: position (WSG84) - see position precision enhancement below as well
+* `4658.70N/00707.72Ez`: position (WSG84) - see position precision enhancement below as well
   * `4658.70N`: latitude (46 degrees, 58.70 minutes north)
   * `/`: [display symbol](http://wa8lmf.net/aprs/APRS_symbols.htm) - table to use (primary symbol table)
   * `00707.72E`: longitude (007 degrees, 07.77 minutes east)
