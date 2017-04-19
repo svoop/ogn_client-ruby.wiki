@@ -14,7 +14,7 @@ The first group is standard APRS:
   * `APRS`: software version (always "APRS")
   * `TCPIP*`: tunneling (always "TCPIP*")
   * `qAC`: [q construct](http://aprs-is.net/q.aspx) (not suited for beacon identifcation)
-  * `GLIDERN2`: receiver callsign (OGN APRS server matching "GLIDERN\d+")
+  * `GLIDERN2`: receiver callsign (APRS server)
 * `/`: either "/" (timestamp and position follow) or ">" (timestamp follows)
 * `211635h`: timestamp in 24h notation UTC (21 hours, 16 minutes, 35 seconds)
 
