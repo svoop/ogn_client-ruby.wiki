@@ -1,12 +1,12 @@
 As of version 0.2.6, a complete receiver status message looks as follows:
 
-    LKHS>APRS,TCPIP*,qAC,GLIDERN2:/211635h v0.2.6.ARM CPU:0.2 RAM:777.7/972.2MB NTP:3.1ms/-3.8ppm 4.902V 0.583A +33.6C 14/16Acfts[1h] RF:+62-0.8ppm/+33.66dB/+19.4dB@10km[112619]/+25.0dB@10km[8/15]
+    LKHS>APRS,TCPIP*,qAC,GLIDERN2:>211635h v0.2.6.ARM CPU:0.2 RAM:777.7/972.2MB NTP:3.1ms/-3.8ppm 4.902V 0.583A +33.6C 14/16Acfts[1h] RF:+62-0.8ppm/+33.66dB/+19.4dB@10km[112619]/+25.0dB@10km[8/15]
 
 ---
 
 The first group is standard APRS:
 
-    LKHS>APRS,TCPIP*,qAC,GLIDERN2:/211635h
+    LKHS>APRS,TCPIP*,qAC,GLIDERN2:>211635h
 
 * `LKHS>`: origin
   * `LKHS`: receiver callsign
